@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="100%" height="100">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B19" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#070B19" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="100" rx="14" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0" y="0" width="900" height="3" fill="url(#lineGrad)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite" />
+  </rect>
+  <text x="450" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#F8FAFC">
+    KARAN KUMAR  //  BUILT WITH PRECISION &amp; ZERO COMPROMISE
+  </text>
+  <text x="450" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#94A3B8">
+    Open to collaborating on TypeScript, Next.js, and Systems Engineering projects
+  </text>
+</svg>
