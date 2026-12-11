@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="100%" height="340">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+  </defs>
+
+  <!-- 3D Drop Shadow Layer -->
+  <rect x="10" y="10" width="882" height="322" rx="16" fill="#00F5D4" opacity="0.08" />
+  <rect x="4" y="4" width="884" height="324" rx="16" fill="url(#cardBg)" stroke="#1E293B" stroke-width="2" />
+
+  <!-- Header -->
+  <text x="32" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#00F5D4">
+    ⚡ CORE STACK &amp; ENGINEERING TELEMETRY
+  </text>
+  <line x1="32" y1="56" x2="860" y2="56" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Left Column: Animated Skill Bars -->
+  <!-- TypeScript / JS -->
+  <text x="32" y="88" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">TypeScript &amp; JavaScript</text>
+  <text x="390" y="88" font-family="ui-monospace, monospace" font-size="13" fill="#00F5D4" text-anchor="end">94%</text>
+  <rect x="32" y="96" width="358" height="10" rx="5" fill="#1E293B" />
+  <rect x="32" y="96" width="336" height="10" rx="5" fill="url(#barCyan)">
+    <animate attributeName="width" from="0" to="336" dur="1.4s" fill="freeze" />
+  </rect>
+
+  <!-- React / Next.js -->
+  <text x="32" y="138" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">React &amp; Next.js</text>
+  <text x="390" y="138" font-family="ui-monospace, monospace" font-size="13" fill="#38BDF8" text-anchor="end">92%</text>
+  <rect x="32" y="146" width="358" height="10" rx="5" fill="#1E293B" />
+  <rect x="32" y="146" width="329" height="10" rx="5" fill="url(#barBlue)">
+    <animate attributeName="width" from="0" to="329" dur="1.6s" fill="freeze" />
+  </rect>
+
+  <!-- Node.js & APIs -->
+  <text x="32" y="188" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Node.js &amp; Backend Architecture</text>
+  <text x="390" y="188" font-family="ui-monospace, monospace" font-size="13" fill="#818CF8" text-anchor="end">88%</text>
+  <rect x="32" y="196" width="358" height="10" rx="5" fill="#1E293B" />
+  <rect x="32" y="196" width="315" height="10" rx="5" fill="url(#barPurple)">
+    <animate attributeName="width" from="0" to="315" dur="1.8s" fill="freeze" />
+  </rect>
+
+  <!-- C & Systems -->
+  <text x="32" y="238" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">C &amp; Low-Level Systems</text>
+  <text x="390" y="238" font-family="ui-monospace, monospace" font-size="13" fill="#00F5D4" text-anchor="end">85%</text>
+  <rect x="32" y="246" width="358" height="10" rx="5" fill="#1E293B" />
+  <rect x="32" y="246" width="304" height="10" rx="5" fill="url(#barCyan)">
+    <animate attributeName="width" from="0" to="304" dur="2s" fill="freeze" />
+  </rect>
+
+  <!-- Python & Tooling -->
+  <text x="32" y="288" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Python, Tailwind CSS &amp; Git</text>
+  <text x="390" y="288" font-family="ui-monospace, monospace" font-size="13" fill="#38BDF8" text-anchor="end">86%</text>
+  <rect x="32" y="296" width="358" height="10" rx="5" fill="#1E293B" />
+  <rect x="32" y="296" width="308" height="10" rx="5" fill="url(#barBlue)">
+    <animate attributeName="width" from="0" to="308" dur="2.2s" fill="freeze" />
+  </rect>
+
+  <!-- Divider -->
+  <line x1="432" y1="74" x2="432" y2="308" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Right Column: 3D Workflow Cards -->
+  <text x="460" y="88" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#7AA2F7">
+    &gt;_ ENGINEERING WORKFLOW
+  </text>
+
+  <!-- Step 1 -->
+  <g transform="translate(460, 105)">
+    <rect x="3" y="3" width="395" height="44" rx="8" fill="#00F5D4" opacity="0.12" />
+    <rect x="0" y="0" width="395" height="44" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+    <circle cx="20" cy="22" r="5" fill="#00F5D4">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="20" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">01. Think Before Coding</text>
+    <text x="36" y="35" font-family="system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Evaluate architecture, edge cases &amp; correctness first</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(460, 159)">
+    <rect x="3" y="3" width="395" height="44" rx="8" fill="#38BDF8" opacity="0.12" />
+    <rect x="0" y="0" width="395" height="44" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+    <circle cx="20" cy="22" r="5" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="20" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">02. Phased Implementation Plan</text>
+    <text x="36" y="35" font-family="system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Break work into clean, verifiable steps</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(460, 213)">
+    <rect x="3" y="3" width="395" height="44" rx="8" fill="#818CF8" opacity="0.12" />
+    <rect x="0" y="0" width="395" height="44" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+    <circle cx="20" cy="22" r="5" fill="#818CF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="20" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">03. Zero-Regression Clean Code</text>
+    <text x="36" y="35" font-family="system-ui, sans-serif" font-size="11.5" fill="#94A3B8">No overlap, no dead code, no feature breaking</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(460, 267)">
+    <rect x="3" y="3" width="395" height="44" rx="8" fill="#C084FC" opacity="0.12" />
+    <rect x="0" y="0" width="395" height="44" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+    <circle cx="20" cy="22" r="5" fill="#C084FC">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="20" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">04. Verify &amp; Ship</text>
+    <text x="36" y="35" font-family="system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Practical, smart, and production-ready delivery</text>
+  </g>
+</svg>
